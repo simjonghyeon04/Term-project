@@ -1,0 +1,42 @@
+[
+  {
+    "comment_id": "c1",
+    "post_id": "p1",
+    "author": "박지민",
+    "content": "다음 영상은 언제 올라오나요? 너무 기대됩니다!",
+    "tone": "친절함",
+    "sentiment": "질문",
+    "status": "completed",
+    "reply": "기대해 주셔서 정말 감사합니다! 다음 영상은 다가오는 금요일에 업로드될 예정이니 조금만 기다려 주세요."
+  },
+  {
+    "comment_id": "c2",
+    "post_id": "p1",
+    "author": "이서연",
+    "content": "오늘 강의 진짜 꿀잼이네요! 이해가 쏙쏙 돼요 최고!",
+    "tone": "유쾌함",
+    "sentiment": "긍정",
+    "status": "completed",
+    "reply": "크으 꿀잼이라니 다행입니다! 앞으로도 귀에 쏙쏙 박히는 꿀강의로 달릴 테니 기대해 주세요! 🔥"
+  },
+  {
+    "comment_id": "c3",
+    "post_id": "p1",
+    "author": "최민수",
+    "content": "중간에 화면이 잠깐 멈춰서 놓친 부분이 있어요. 자막도 있으면 좋겠어요.",
+    "tone": "정중함",
+    "sentiment": "불만/건의",
+    "status": "completed",
+    "reply": "시청 중에 불편을 드려 죄송합니다. 말씀해주신 화면 멈춤 현상을 확인해보고, 자막 추가에 대해서도 긍정적으로 검토해 보겠습니다!"
+  },
+  {
+    "comment_id": "c4",
+    "post_id": "p1",
+    "author": "정하나",
+    "content": "링크 공유해주신 자료 다운로드했습니다.",
+    "tone": "간결함",
+    "sentiment": "긍정",
+    "status": "completed",
+    "reply": "자료가 유용하게 쓰였으면 좋겠습니다! 감사합니다."
+  }
+]
